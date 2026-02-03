@@ -1,0 +1,67 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+h1 {
+    font-size: 36px;
+}
+
+img {
+    width: 150px;
+    margin: 20px 0;
+}
+
+#buttons {
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+}
+
+button {
+    font-size: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+#yes {
+    margin-right: 40px;
+}
+
+#no {
+    position: absolute;
+}
+
+.celebration {
+    position: fixed;
+    inset: 0;
+    background: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+    z-index: 999;
+}
+
+.celebration h1 {
+    font-size: 50px;
+    margin: 0;
+    z-index: 1;
+}
+
+.firework {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    animation: explode 1s forwards;
+}
+
+@keyframes explode {
+    0% { transform: scale(1); opacity: 1; }
+    100% { transform: scale(6); opacity: 0; }
+}
